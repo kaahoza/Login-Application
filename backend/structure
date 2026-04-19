@@ -1,0 +1,32 @@
+fintech-tracker/
+│
+├── backend/                  ← Django project
+│   ├── fintrack/             ← Project config
+│   │   ├── settings.py       ← Database, auth, installed apps
+│   │   ├── urls.py           ← Root URL routing
+│   │   └── wsgi.py           ← Server entry point
+│   │
+│   ├── users/                ← User auth app
+│   │   ├── models.py         ← User model
+│   │   ├── views.py          ← Register, login, logout
+│   │   ├── serializers.py    ← JSON formatting
+│   │   └── urls.py           ← /api/users/ routes
+│   │
+│   ├── transactions/         ← Core feature app
+│   │   ├── models.py         ← Transaction, Category models
+│   │   ├── views.py          ← CRUD operations
+│   │   ├── serializers.py    ← JSON formatting
+│   │   └── urls.py           ← /api/transactions/ routes
+│   │
+│   ├── analytics/            ← Dashboard data app
+│   │   ├── views.py          ← Spending summaries
+│   │   └── urls.py           ← /api/analytics/ routes
+│   │
+│   └── advisor/              ← AI budget advice app
+│       ├── views.py          ← Calls AI API
+│       └── urls.py           ← /api/advisor/ routes
+│
+├── frontend/                 ← React app
+├── tests/                    ← All test files
+├── requirements.txt
+└── README.md
